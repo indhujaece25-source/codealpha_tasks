@@ -1,0 +1,69 @@
+
+[
+  {
+    "question": "How can I apply for college admission?",
+    "answer": "Students can apply for admission through the college admission office or official website. Contact the admission department for application details.",
+    "keywords": "admission apply join college application"
+  },
+  {
+    "question": "What courses are available?",
+    "answer": "The college offers various undergraduate and postgraduate courses. Contact the academic department for the complete course list.",
+    "keywords": "courses branches departments degree"
+  },
+  {
+    "question": "What is the fee structure?",
+    "answer": "The fee structure depends on the selected course and admission category. Contact the accounts office for exact fee details.",
+    "keywords": "fees payment tuition amount"
+  },
+  {
+    "question": "Is hostel facility available?",
+    "answer": "Students can contact the college hostel office to know about accommodation, facilities and hostel fees.",
+    "keywords": "hostel accommodation room stay"
+  },
+  {
+    "question": "Does the college provide placement?",
+    "answer": "The placement department provides career guidance, training and placement-related support to students.",
+    "keywords": "placement job career company interview"
+  },
+  {
+    "question": "What are the library timings?",
+    "answer": "Students can contact the library staff to confirm library opening hours and borrowing rules.",
+    "keywords": "library books reading timing"
+  },
+  {
+    "question": "How are examinations conducted?",
+    "answer": "Examinations are conducted according to the academic schedule. Students should check official exam notifications for dates and instructions.",
+    "keywords": "exam examination test semester timetable"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Commonly required documents include academic certificates, transfer certificate, identity proof and passport-size photographs. Confirm the exact list with the admission office.",
+    "keywords": "documents certificates marksheet admission"
+  },
+  {
+    "question": "Is college bus transport available?",
+    "answer": "Students can contact the transport department for bus routes, availability and transport fees.",
+    "keywords": "bus transport travel route"
+  },
+  {
+    "question": "What are the college working hours?",
+    "answer": "College working hours may vary by department and academic schedule. Check the official timetable for accurate timings.",
+    "keywords": "college timing working hours schedule"
+  }
+  ,
+  {
+    "question": "What is the admission process?",
+    "answer": "Students can apply through the college admission office or official website. Contact the admission office for eligibility and application details.",
+    "keywords": "admission process joining procedure apply"
+  },
+  {
+    "question": "What are the college timings?",
+    "answer": "College working hours vary by department. Check the official timetable for accurate timings.",
+    "keywords": "college timings working hours schedule"
+  },
+  {
+    "question": "How can I contact the college?",
+    "answer": "Visit the official college website for contact details or contact the college administration office.",
+    "keywords": "contact college phone email address office"
+  }
+]
